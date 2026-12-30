@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — Ondara Salon &amp; Barbershop Template</title>
+<meta name="description" content="Salon and barbershop appointment booking template with a real time-slot engine.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sample-bar">SAMPLE template data — fictional salon, stylists, prices &amp; reviews. Replace with your own.</div>
+<header class="site-head">
+  <a class="logo" href="index.html"><span class="logo-mark">O</span> Ondara</a>
+  <button class="burger" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><img class="ic" src="assets/icons/menu.svg" alt="" aria-hidden="true" width="20" height="20"></button>
+  <nav id="main-nav" class="main-nav" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="services.html">Services</a><a href="stylists.html">Stylists</a><a href="gallery.html">Gallery</a><a href="gift-cards.html">Gift cards</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  <a class="btn btn-clay head-cta" href="booking.html">Book a chair</a>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Salon · Barbershop · Sample studio</p>
+    <h1>Book the chair,<br>not the phone tag.</h1>
+    <p class="lede">Pick a service, pick your stylist, and see only the slots that actually fit before closing. No double-booking theatre, no “call us to confirm”.</p>
+    <div class="hero-slots">
+      <span class="hero-slots-label">Open today</span>
+      <div class="slot-row" data-today-slots aria-live="polite"></div>
+    </div>
+    <div class="hero-cta"><a class="btn btn-clay" href="booking.html">Book an appointment</a>
+    <a class="btn btn-ghost" href="services.html">Services &amp; prices</a></div>
+    <ul class="trust-row">
+      <li><img class="ic" src="assets/icons/shield.svg" alt="" aria-hidden="true" width="20" height="20"> Deposit only on long services</li>
+      <li><img class="ic" src="assets/icons/bell.svg" alt="" aria-hidden="true" width="20" height="20"> Reminder before your slot</li>
+      <li><img class="ic" src="assets/icons/calendar-check.svg" alt="" aria-hidden="true" width="20" height="20"> Free cancel up to 4 h</li>
+    </ul>
+  </div>
+  <div class="hero-media">
+    <img src="assets/img/hero-interior.jpg" alt="Warm salon interior with leather barber chairs (demo photo)" width="1400" height="933">
+    
+<aside class="appt-card" aria-label="Sample appointment card">
+  <div class="appt-top"><span class="appt-label">Next chair · SAMPLE</span><span class="chip chip-tint" data-next-slot>Today 14:30</span></div>
+  <p class="appt-service">Skin fade + beard sculpt</p>
+  <p class="appt-meta">with Mara Voss · 75 min · $58</p>
+  <div class="appt-perf" aria-hidden="true"></div>
+  <div class="appt-row"><span>Deposit due</span><strong>$0 — under 90 min</strong></div>
+  <div class="appt-row"><span>Free cancellation</span><strong>up to 4 h before</strong></div>
+  <a class="btn btn-clay btn-block" href="booking.html">See all open slots</a>
+</aside>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Most booked</h2><a class="text-link" href="services.html">Full price list <img class="ic ic-sm" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true" width="20" height="20"></a></div>
+  <div class="svc-list" data-services data-cat="popular"></div>
+  <p class="fineprint">Sample prices. Duration chips are real: the booking engine only offers start times where the full service fits before closing.</p>
+</section>
+
+<section class="section split">
+  <img class="split-img" src="assets/img/barber-working.jpg" alt="Barber cutting a client's hair (demo photo)" width="1400" height="933" loading="lazy">
+  <div>
+    <p class="eyebrow">Why the slot grid matters</p>
+    <h2>A 2 h 30 colour never starts at 18:00.</h2>
+    <p>Closing is 20:00, so the engine disables that slot and says why — instead of letting a client book it and get a cancellation call. Stylists only appear for services they actually offer, and long services ask for a deposit up front.</p>
+    <ul class="check-list">
+      <li><img class="ic" src="assets/icons/check.svg" alt="" aria-hidden="true" width="20" height="20"> Duration-aware slots, closing-time safe</li>
+      <li><img class="ic" src="assets/icons/check.svg" alt="" aria-hidden="true" width="20" height="20"> Stylist ↔ service matching</li>
+      <li><img class="ic" src="assets/icons/check.svg" alt="" aria-hidden="true" width="20" height="20"> Deposit &amp; cancellation policy in the summary</li>
+      <li><img class="ic" src="assets/icons/check.svg" alt="" aria-hidden="true" width="20" height="20"> WhatsApp / form / Fresha handoff, honestly labelled</li>
+    </ul>
+    <a class="btn btn-ink" href="booking.html">Try the booking flow</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Book by person</h2><a class="text-link" href="stylists.html">All stylists <img class="ic ic-sm" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true" width="20" height="20"></a></div>
+  <div class="stylist-grid" data-stylists="3"></div>
+</section>
+
+<section class="section band">
+  <h2>Gift the good hair day.</h2>
+  <p>Gift cards from $25, redeemable against any service. Sample denominations — wire them to your payment link.</p>
+  <a class="btn btn-clay" href="gift-cards.html">Gift cards</a>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Sample reviews</h2><span class="chip chip-tint">SAMPLE</span></div>
+  <div class="review-grid">
+    <blockquote><p>“Booked a fade at 23:40, sat down at 10:00 next morning. The slot I picked was the slot I got.”</p><footer>— Sample client, skin fade</footer></blockquote>
+    <blockquote><p>“It told me 18:00 was too late for a full colour and offered 16:30 instead. Honest software.”</p><footer>— Sample client, balayage</footer></blockquote>
+    <blockquote><p>“Deposit for the long appointment, free cancel before. Fair both ways.”</p><footer>— Sample client, keratin</footer></blockquote>
+  </div>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div><a class="logo light" href="index.html"><span class="logo-mark">O</span> Ondara</a>
+    <p class="foot-note">Sample salon &amp; barbershop. Front-end template — bookings hand off to WhatsApp, a form service, or your Fresha/Booksy link.</p></div>
+    <div><h3>Visit</h3><p>14 Sample Lane<br>Open Mon–Sat 09:00–20:00<br>Sun 10:00–18:00</p></div>
+    <div><h3>Book</h3><p><a href="booking.html">Book online</a><br><a href="services.html">Services &amp; prices</a><br><a href="gift-cards.html">Gift cards</a></p></div>
+    <div><h3>Policies</h3><p><a href="faq.html#deposit">Deposit policy</a><br><a href="faq.html#cancel">Cancellation</a><br><a href="contact.html">Contact</a></p></div>
+  </div>
+  <p class="foot-legal">© <span data-year>2026</span> Ondara (sample). Demo photos: Pexels — see photos/SOURCES.md. Template by Ryota Clouds Nexus.</p>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/photos/barber-client.js"></script>
+<script src="assets/js/photos/barber-working.js"></script>
+<script src="assets/js/photos/beard-trim.js"></script>
+<script src="assets/js/photos/hero-interior.js"></script>
+<script src="assets/js/photos/masters-customers.js"></script>
+<script src="assets/js/photos/razor-detail.js"></script>
+<script src="assets/js/photos/salon-chairs.js"></script>
+<script src="assets/js/photos/salon-interior.js"></script>
+<script src="assets/js/photos/tools-detail.js"></script>
+<script src="assets/js/photos/woman-haircut.js"></script>
+<script src="assets/js/photos.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
